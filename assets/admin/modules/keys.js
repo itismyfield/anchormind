@@ -75,9 +75,9 @@ export const KEY_MODE_OPTIONS = ["recall-only", "write-only", "onboarding"];
 
 /**
  * 키 상세의 권한 토글. 서버 lib/admin/key-policy.js의 KEY_PERMISSION_VALUES와 같다(trusted_origin은 출처
- * 신뢰 등급 상한, anchor는 앵커 지정 권한, review_off와 review_all은 검토 대기열 방식이며 하나만 둘 수 있다).
+ * 신뢰 등급 상한, anchor는 앵커 지정 권한, master_scope는 마스터 소유 기억 범위, review_off와 review_all은 검토 대기열 방식이며 하나만 둘 수 있다).
  */
-export const KEY_PERMISSION_TOGGLES = ["read", "write", "trusted_origin", "anchor", "review_off", "review_all"];
+export const KEY_PERMISSION_TOGGLES = ["read", "write", "trusted_origin", "anchor", "master_scope", "review_off", "review_all"];
 
 /** 함께 둘 수 없는 검토 방식 표지 */
 const REVIEW_TOGGLES = ["review_off", "review_all"];
